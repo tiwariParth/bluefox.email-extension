@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "BlueFox Email - DNS Record Checker",
+  "version": "1.0.0",
+  "description": "Check SPF, DKIM, DMARC, and MX records for any domain instantly",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.bluefox.email/*",
+    "http://localhost:*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
